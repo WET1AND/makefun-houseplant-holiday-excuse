@@ -1,24 +1,25 @@
-// Houseplant excuse entry — CAP 200, target 140-198, one sentence.
-// Candidate pool: 10 drafted excuses covering vague watering notes,
-// well-meaning neighbours, closed blinds, cold tap water, hallway light,
-// moved pots, prosecco dregs, and elegant dried-arrangement resignation.
-// Scored pairwise on specificity, twist, numbers, scene, memorability, voice.
-// Runner-up #1 had eleven days + blinds but a weaker "watered once" beat.
-// Runner-up #9 had a sharp prosecco/Thursday kicker but squandered the
-// plant's dignified grievance on a party detail instead of sunlight.
-// Runner-up #6 was the most dignified voice yet lacked watering instructions.
-// Winner #10 wins because the neighbour actually obeys, so the betrayal is
-// the owner's vague note and the unopened blinds — wounded, almost reasonable.
-// Beats: eleven days away -> "a splash on Thursday" -> she did -> no blinds
-// -> dropped every leaf rather than be a damp sponge for the whole holiday.
-// Revision pass: cut "looking like" to "as" for a colder, more dignified kicker.
-// Petty, wounded, dignified plant voice; no names, no links, one sentence.
-// Cap check: code-point length guard throws above CAP before any file write.
+// Houseplant2 — CAP 200, aim 60-150, ONE sentence excuse for dying on holiday.
+// Candidate pool of 10: sticky-note care plan, out-of-office reply, "immortal"
+// sitter briefing, "dried arrangement" rebrand, postcard instead of water,
+// "the easy one" label, cactus schedule, "low maintenance" downgrade,
+// "don't touch anything" note, and "practically immortal" belief.
+// Pairwise ranking on freshness, sting, brevity, voice, and holiday cue.
+// Runner-up #2 ("promoted me to dried arrangement") had the best absurd
+// reversal but explained the rebrand, not the death, so it lost on brief.
+// Runner-up #3 ("told the sitter I was practically immortal") was tight
+// yet reused the sitter setup from the losing 11-days/blinds version.
+// Runner-up #8 ("low maintenance" downgrade) shared the same root joke.
+// Winner #1 wins on an utterly new cause of death: the owner's own label.
+// Beats: not thirst -> being called "the easy one" -> a self-fulfilling
+// death sentence delivered in one dignified, petty, absurd sentence.
+// Revision pass: cut "while you were away", "described as", and the trailing
+// "left to prove it" so the label lands alone, colder and much shorter.
+// Plain JS with node:fs; code-point guard throws above CAP before any write.
 // Output contract: /output/entry.txt gets text + newline; log "n/CAP" and text.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const CAP = 200;
-const text = "You were away eleven days and told the neighbour a splash on Thursday; she did, but nobody opened the blinds, so I dropped every leaf rather than spend your holiday as a damp sponge.";
+const text = "I didn't die of thirst—I died of being called 'the easy one.'";
 
 const length = [...text].length;
 if (length > CAP) {
